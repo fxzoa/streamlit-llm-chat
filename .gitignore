@@ -1,4 +1,5 @@
 .venv/
 .env
+providers.json
 __pycache__/
 *.pyc
